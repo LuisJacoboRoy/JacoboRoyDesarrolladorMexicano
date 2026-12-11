@@ -1,0 +1,21 @@
+export const services = [
+  { slug:'desarrollo-de-sistemas', name:'Desarrollo de sistemas', short:'Sistemas web y empresariales a medida, escalables y seguros.', image:'desarrollo.svg', alt:'Ilustración de desarrollo de sistemas web',
+    description:'Diseño y desarrollo de sistemas de información para sector público, político y empresarial: gestión de datos, paneles de control, automatización de procesos y plataformas digitales con React, Node.js y bases de datos SQL.',
+    deliverables:['Análisis y arquitectura del sistema','Desarrollo full stack','Paneles administrativos y reportes','Despliegue y acompañamiento'], keywords:['sistemas web','full stack','React','Node.js','SQL'] },
+  { slug:'analisis-de-datos', name:'Análisis de datos', short:'Monitoreo, dashboards y reportes para decidir con datos.', image:'datos.svg', alt:'Ilustración de análisis de datos y dashboards',
+    description:'Análisis de datos empresariales, monitoreo GPS de flotas, sistemas Sisco y tableros de indicadores que convierten registros masivos en decisiones operativas claras.',
+    deliverables:['Limpieza y modelado de datos','Dashboards e indicadores','Monitoreo GPS y alertas','Reportes ejecutivos'], keywords:['análisis de datos','dashboard','GPS','Sisco','indicadores'] },
+  { slug:'diseno-institucional', name:'Diseño institucional', short:'Identidad, manuales y señalética para instituciones.', image:'institucional.svg', alt:'Ilustración de diseño institucional e identidad',
+    description:'Diseño institucional para organismos públicos y educativos: identidad visual, manuales de procedimiento, señalética, wayfinding y sistemas gráficos coherentes en todos los puntos de contacto.',
+    deliverables:['Identidad visual institucional','Manuales de procedimiento','Señalética y wayfinding','Plantillas y sistemas gráficos'], keywords:['diseño institucional','identidad visual','señalética','wayfinding'] },
+  { slug:'diseno-editorial-y-marca', name:'Diseño editorial y de marca', short:'Editorial, branding y diseño UI/UX con criterio.', image:'editorial.svg', alt:'Ilustración de diseño editorial y de marca',
+    description:'Diseño editorial para medios impresos y digitales, identidad de marca, carteles y experiencia de usuario UI/UX que ordena la información y eleva la percepción de cada proyecto.',
+    deliverables:['Diseño editorial impreso y digital','Branding e imagen corporativa','Diseño UI/UX','Carteles y piezas de campaña'], keywords:['diseño editorial','branding','UI/UX','imagen corporativa'] },
+  { slug:'identidad-digital-y-seo', name:'Identidad digital y SEO de entidad', short:'Perfiles enlazados, datos estructurados y reconocimiento.', image:'seo.svg', alt:'Ilustración de identidad digital y SEO de entidad',
+    description:'Construcción de identidad digital verificable: perfiles exactos enlazados, datos estructurados Schema.org, sitemap, breadcrumbs y señales de entidad para que buscadores reconozcan personas, marcas y negocios.',
+    deliverables:['Auditoría de entidad y perfiles','Schema.org Person y Organization','Sitemap y breadcrumbs','Enlazado sameAs y rel=me'], keywords:['SEO de entidad','Schema.org','datos estructurados','Knowledge Graph'] },
+  { slug:'automatizacion-e-ia', name:'Automatización e IA aplicada', short:'Agentes y flujos que atienden, registran y responden.', image:'ia.svg', alt:'Ilustración de automatización e inteligencia artificial aplicada',
+    description:'Automatización de atención y operación con inteligencia artificial: agentes conversacionales, integración con WhatsApp y APIs, registro en bases de datos y paneles de seguimiento en tiempo real.',
+    deliverables:['Agentes conversacionales','Integración WhatsApp y APIs','Paneles de seguimiento','Automatización de procesos'], keywords:['automatización','agentes IA','WhatsApp API','integraciones'] },
+];
+export const serviceBySlug = (slug) => services.find((s) => s.slug === slug);

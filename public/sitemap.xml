@@ -3,19 +3,41 @@
   <url>
     <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/</loc>
     <lastmod>2026-12-11</lastmod>
-    <priority>1.0</priority>
-    <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/about</loc>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/</loc>
     <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-    <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/gallery</loc>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/desarrollo-de-sistemas/</loc>
     <lastmod>2026-12-11</lastmod>
-    <priority>0.6</priority>
-    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/analisis-de-datos/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/diseno-institucional/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/diseno-editorial-y-marca/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/identidad-digital-y-seo/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/automatizacion-e-ia/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/about/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/gallery/</loc>
+    <lastmod>2026-12-11</lastmod>
   </url>
 </urlset>

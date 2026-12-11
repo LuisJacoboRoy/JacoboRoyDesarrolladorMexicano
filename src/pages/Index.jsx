@@ -3,6 +3,9 @@ import ExperienceCard from '../components/ExperienceCard';
 import ProjectCard from '../components/ProjectCard';
 import ProfilePhoto from '../components/ProfilePhoto';
 import '../styles/index.css';
+import '../styles/services.css';
+import { Link } from 'react-router-dom';
+import { services } from '../data/services';
 
 function Index() {
   const experiences = [
@@ -102,6 +105,19 @@ function Index() {
               Ver Trabajo
             </a>
           </div>
+        </div>
+      </section>
+
+      <section id="servicios" className="services-home" aria-label="Servicios">
+        <h2 className="section-title">Servicios</h2>
+        <div className="services-grid services-grid-home">
+          {services.map((s) => (
+            <article className="service-card" key={s.slug}>
+              <img src={`${import.meta.env.BASE_URL}images/servicios/${s.image}`} alt={s.alt} width="640" height="360" loading="lazy" decoding="async" />
+              <h3><Link to={`/servicios/${s.slug}`}>{s.name}</Link></h3>
+              <p>{s.short}</p>
+              <Link className="service-more" to={`/servicios/${s.slug}`}>Ver servicio →</Link>
+            </article>))}
         </div>
       </section>
 

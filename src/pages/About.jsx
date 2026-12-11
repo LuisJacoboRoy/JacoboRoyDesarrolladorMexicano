@@ -1,5 +1,6 @@
 import React from 'react';
 import ProfilePhoto from '../components/ProfilePhoto';
+import Breadcrumb from '../components/Breadcrumb';
 import '../styles/about.css';
 import '../styles/about-animations.css';
 
@@ -100,6 +101,7 @@ function About() {
 
   return (
     <div className="about-page">
+      <Breadcrumb items={[{name:'Inicio',path:'/'},{name:'Perfil',path:'/about'}]} />
       {/* Header Section - Magic Portfolio Style */}
       <section className="about-header">
         <div className="header-content">

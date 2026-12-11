@@ -362,3 +362,9 @@
     width: 100%;
   }
 }
+
+.hero{background:radial-gradient(60rem 30rem at 50% -10%,rgba(59,130,246,.28),transparent 60%)}
+.services-home{max-width:1200px;margin:0 auto;padding:5rem 0 1rem;border-top:1px solid var(--border-color)}
+.services-grid-home{padding-top:0}
+.service-card h3{font-size:1.35rem;padding:1.25rem 1.5rem .5rem}
+.service-card h3 a{color:var(--text-primary)}

@@ -5,7 +5,7 @@ function ProfilePhoto() {
   return (
     <div className="profile-photo-container">
       <img 
-        src="/images/profile.jpg" 
+        src={`${import.meta.env.BASE_URL}images/profile.jpg`} width="460" height="460" fetchPriority="high" decoding="async" 
         alt="Luis Jacobo Santos Roy" 
         className="profile-photo"
       />

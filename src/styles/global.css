@@ -133,7 +133,8 @@ button:focus, .btn:focus {
   border-width: 0;
 }
 
-/* Smooth transitions */
-* {
-  transition: background-color var(--transition), color var(--transition), border-color var(--transition);
-}
+::selection{background:var(--accent-color);color:#fff}
+:focus-visible{outline:3px solid var(--accent-color);outline-offset:3px}
+.route-loading{padding:4rem 2rem;text-align:center}
+img{max-width:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}

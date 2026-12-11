@@ -44,8 +44,11 @@ function Header() {
           <Link to="/" className="nav-link" onClick={() => setIsMenuOpen(false)}>
             Home
           </Link>
+          <Link to="/servicios" className="nav-link" onClick={() => setIsMenuOpen(false)}>
+            Servicios
+          </Link>
           <Link to="/about" className="nav-link" onClick={() => setIsMenuOpen(false)}>
-            About
+            Perfil
           </Link>
           <Link to="/gallery" className="nav-link" onClick={() => setIsMenuOpen(false)}>
             Gallery
