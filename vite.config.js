@@ -23,7 +23,11 @@ const routes = [
   })),
   { path: '/about/', title: 'Perfil — Luis Jacobo Santos Roy', desc: 'Perfil profesional de Luis Jacobo Santos Roy: desarrollador y diseñador mexicano, especialista en IT y análisis de datos.',
     schema: [{ '@type': 'ProfilePage', '@id': `${SITE}/about/#webpage`, url: `${SITE}/about/`, name: 'Perfil', mainEntity: person }, crumbs([{ name: 'Inicio', path: '/' }, { name: 'Perfil', path: '/about/' }])] },
-  { path: '/gallery/', title: 'Galería — Luis Jacobo Santos Roy', desc: 'Galería de líneas de trabajo: desarrollo, datos, diseño e identidad digital.',
+  { path: '/proyectos/', title: 'Proyectos — Luis Jacobo Santos Roy', desc: 'Proyectos de sistemas electorales, monitoreo GPS, medios digitales e identidad de entidad.',
+    schema: [{ '@type': 'CollectionPage', '@id': `${SITE}/proyectos/#webpage`, url: `${SITE}/proyectos/`, name: 'Proyectos', about: person }, crumbs([{ name: 'Inicio', path: '/' }, { name: 'Proyectos', path: '/proyectos/' }])] },
+  { path: '/contacto/', title: 'Contacto — Luis Jacobo Santos Roy', desc: 'Contacto para servicios de desarrollo, datos, diseño, identidad digital y automatización.',
+    schema: [{ '@type': 'ContactPage', '@id': `${SITE}/contacto/#webpage`, url: `${SITE}/contacto/`, name: 'Contacto', about: person }, crumbs([{ name: 'Inicio', path: '/' }, { name: 'Contacto', path: '/contacto/' }])] },
+  { path: '/gallery/',  title: 'Galería — Luis Jacobo Santos Roy', desc: 'Galería de líneas de trabajo: desarrollo, datos, diseño e identidad digital.',
     schema: [{ '@type': 'CollectionPage', '@id': `${SITE}/gallery/#webpage`, url: `${SITE}/gallery/`, name: 'Galería', about: person }, crumbs([{ name: 'Inicio', path: '/' }, { name: 'Galería', path: '/gallery/' }])] },
 ];
 

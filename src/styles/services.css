@@ -20,3 +20,11 @@
 .service-others{list-style:none;display:flex;flex-wrap:wrap;gap:1rem}
 .service-others a{border:1px solid var(--border-color);border-radius:999px;padding:.5rem 1rem;display:inline-block}
 @media (prefers-reduced-motion:reduce){.service-card{transition:none}}
+
+.service-area{max-width:1200px;margin:0 auto;padding:1rem 0 0}
+.service-area-title{padding:2.5rem 2rem 0;font-size:1.6rem}
+.service-area-title::after{content:"";display:block;width:64px;height:3px;margin-top:.6rem;border-radius:2px;background:linear-gradient(90deg,var(--accent-color),#22d3ee)}
+.services-grid-area{padding-top:2rem}
+.service-card{box-shadow:0 10px 30px rgba(2,6,23,.25)}
+.service-card h3{font-size:1.35rem;padding:1.25rem 1.5rem .5rem}
+.service-card h3 a{color:var(--text-primary)}

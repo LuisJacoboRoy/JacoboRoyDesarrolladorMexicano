@@ -29,3 +29,7 @@
     padding-top: 1rem;
   }
 }
+
+.footer-nav{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:center;margin-top:1rem}
+.footer-nav a{color:var(--text-secondary);font-weight:500}
+.footer-nav a:hover{color:var(--accent-color)}
