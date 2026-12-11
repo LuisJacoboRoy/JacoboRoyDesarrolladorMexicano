@@ -59,25 +59,25 @@ function Index() {
     {
       title: 'Tuxtepec en Línea',
       description: 'Plataforma digital innovadora con contenidos, gestión de usuarios y análisis de datos. Desarrollo full stack con React y Node.js para sector público y comercial.',
-      image: '/projects/tuxtepec.jpg',
+      image: `${import.meta.env.BASE_URL}images/servicios/contenidos.svg`,
       tags: ['React', 'Node.js', 'Full Stack', 'Oaxaca'],
-      link: 'https://tuxtepec.mx',
+      link: null,
       sourceLink: 'https://github.com/LuisJacoboRoy'
     },
     {
       title: 'Sistemas Electorales IEPC',
       description: 'Sistemas de gestión de datos electorales a gran escala. Optimización de bases de datos, reportes automáticos y análisis de millones de registros.',
-      image: '/projects/iepc.jpg',
+      image: `${import.meta.env.BASE_URL}images/servicios/institucional.svg`,
       tags: ['SQL', 'Backend', 'Big Data', 'Jalisco'],
-      link: '#',
+      link: null,
       sourceLink: 'https://github.com/LuisJacoboRoy'
     },
     {
       title: 'Monitoreo GPS - Grupo Tomza',
       description: 'Sistema de monitoreo GPS en tiempo real para flotas de transporte. Análisis Sisco, dashboards y reportes para gestión de logística empresarial.',
-      image: '/projects/gps.jpg',
+      image: `${import.meta.env.BASE_URL}images/servicios/datos.svg`,
       tags: ['GPS', 'Real-time', 'Analytics', 'Chihuahua'],
-      link: '#',
+      link: null,
       sourceLink: 'https://github.com/LuisJacoboRoy'
     }
   ];
@@ -116,7 +116,7 @@ function Index() {
               <img src={`${import.meta.env.BASE_URL}images/servicios/${s.image}`} alt={s.alt} width="640" height="360" loading="lazy" decoding="async" />
               <h3><Link to={`/servicios/${s.slug}`}>{s.name}</Link></h3>
               <p>{s.short}</p>
-              <Link className="service-more" to={`/servicios/${s.slug}`}>Ver servicio →</Link>
+              <Link className="service-more" to={`/servicios/${s.slug}`} aria-label={`Ver servicio ${s.name}`}>Ver servicio →</Link>
             </article>))}
         </div>
       </section>

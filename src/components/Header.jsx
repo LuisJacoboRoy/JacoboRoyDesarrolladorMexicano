@@ -33,14 +33,14 @@ function Header() {
         <button 
           className={`menu-toggle ${isMenuOpen ? 'active' : ''}`}
           onClick={() => setIsMenuOpen(!isMenuOpen)}
-          aria-label="Toggle menu"
+          aria-label={isMenuOpen ? "Cerrar menú" : "Abrir menú"} aria-expanded={isMenuOpen} aria-controls="navegacion-principal"
         >
           <span></span>
           <span></span>
           <span></span>
         </button>
 
-        <div className={`nav-links ${isMenuOpen ? 'active' : ''}`}>
+        <div id="navegacion-principal" className={`nav-links ${isMenuOpen ? 'active' : ''}`}>
           <Link to="/" className="nav-link" onClick={() => setIsMenuOpen(false)}>
             Home
           </Link>
@@ -62,8 +62,8 @@ function Header() {
           <button 
             onClick={toggleTheme}
             className="nav-link theme-toggle"
-            aria-label="Toggle theme"
-            title={isDarkMode ? 'Light mode' : 'Dark mode'}
+            aria-label={isDarkMode ? "Activar modo claro" : "Activar modo oscuro"}
+            title={isDarkMode ? 'Modo claro' : 'Modo oscuro'}
           >
             {isDarkMode ? '☀️' : '🌙'}
           </button>

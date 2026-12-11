@@ -21,7 +21,7 @@ export default function Services() {
               <img src={`${base}images/servicios/${s.image}`} alt={s.alt} width="640" height="360" loading="lazy" decoding="async" />
               <h3><Link to={`/servicios/${s.slug}`}>{s.name}</Link></h3>
               <p>{s.short}</p>
-              <Link className="service-more" to={`/servicios/${s.slug}`}>Ver servicio →</Link>
+              <Link className="service-more" to={`/servicios/${s.slug}`} aria-label={`Ver servicio ${s.name}`}>Ver servicio →</Link>
             </article>))}
         </div>
       </section>))}

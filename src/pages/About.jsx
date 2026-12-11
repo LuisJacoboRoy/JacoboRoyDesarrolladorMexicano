@@ -121,7 +121,7 @@ function About() {
             </div>
             <div className="header-socials">
               {socialLinks.map((link, idx) => (
-                <a key={idx} href={link.url} target="_blank" rel="me noopener noreferrer" className="social-link" title={link.label}>
+                <a key={idx} href={link.url} target="_blank" rel="me noopener noreferrer" className="social-link" title={link.label} aria-label={link.label}>
                   {link.icon}
                 </a>
               ))}

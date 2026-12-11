@@ -12,8 +12,9 @@ const Contact = lazy(() => import('./pages/Contact'));
 function App() {
   return (
     <div className="app-container">
+      <a className="skip-link" href="#contenido">Saltar al contenido</a>
       <Header />
-      <main className="main-content">
+      <main className="main-content" id="contenido">
         <Suspense fallback={<p className="route-loading">Cargando…</p>}>
           <Routes>
             <Route path="/" element={<Index />} />

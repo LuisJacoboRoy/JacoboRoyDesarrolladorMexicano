@@ -18,7 +18,7 @@ export default function Projects() {
       {projects.map((pr)=>(<article className="service-card" key={pr.name}>
         <img src={`${base}images/servicios/${pr.img}`} alt={`Ilustración de ${pr.name}`} width="640" height="360" loading="lazy" decoding="async" />
         <h2>{pr.name}</h2><p><strong>{pr.area}</strong></p><p>{pr.text}</p>
-        <Link className="service-more" to={`/servicios/${pr.slug}`}>Servicio relacionado →</Link>
+        <Link className="service-more" to={`/servicios/${pr.slug}`} aria-label={`Servicio relacionado con ${pr.name}`}>Servicio relacionado →</Link>
       </article>))}
     </section>
   </div>);
