@@ -192,8 +192,6 @@
   }
 }
 
-  color: var(--text-secondary);
-}
 
 .link-button.secondary:hover {
   background-color: var(--border-color);

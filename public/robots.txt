@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Allow: /about
 
-Sitemap: https://jacobo-roy.com/sitemap.xml
+Sitemap: https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/sitemap.xml

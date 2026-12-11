@@ -129,17 +129,20 @@ function Index() {
       <section className="social-section">
         <h2 className="section-title">Conecta Conmigo</h2>
         <div className="social-links">
-          <a href="https://github.com/LuisJacoboRoy" target="_blank" rel="noopener noreferrer" className="social-link">
-            GitHub Principal
+          <a href="https://github.com/LuisJacoboRoy" target="_blank" rel="me noopener noreferrer" className="social-link">
+            GitHub
           </a>
-          <a href="https://github.com/JacoboRoy" target="_blank" rel="noopener noreferrer" className="social-link">
-            GitHub Personal
-          </a>
-          <a href="https://linkedin.com/in/jacoboroy" target="_blank" rel="noopener noreferrer" className="social-link">
+          <a href="https://www.linkedin.com/in/luis-jacobo-santos-roy-39a4b9123" target="_blank" rel="me noopener noreferrer" className="social-link">
             LinkedIn
           </a>
-          <a href="https://behance.net/jacoboroy" target="_blank" rel="noopener noreferrer" className="social-link">
+          <a href="https://www.behance.net/jacoboroy" target="_blank" rel="me noopener noreferrer" className="social-link">
             Behance
+          </a>
+          <a href="https://me.developers.google.com/u/luisjacobosantosroy" target="_blank" rel="me noopener noreferrer" className="social-link">
+            Google Developer
+          </a>
+          <a href="https://gdg.community.dev/u/m9rnbn/" target="_blank" rel="me noopener noreferrer" className="social-link">
+            GDG
           </a>
           <a href="mailto:killerpollo22@msn.com" className="social-link">
             Email

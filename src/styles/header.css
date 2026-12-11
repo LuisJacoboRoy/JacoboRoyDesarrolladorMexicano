@@ -271,10 +271,7 @@
 .nav-links.active .nav-link:nth-child(4) { animation-delay: 0.2s; }
 .nav-links.active .nav-link:nth-child(5) { animation-delay: 0.25s; }
 
-    flex-direction: column;
-    gap: 1rem;
-  }
-
+@media (max-width: 768px) {
   .nav-links {
     flex-direction: column;
     gap: 1rem;

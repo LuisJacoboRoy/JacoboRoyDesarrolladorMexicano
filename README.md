@@ -52,10 +52,11 @@ Especialista en la gestión de identidades digitales y sistemas empresariales. H
 
 ## 🔗 Ecosistema Digital y Contacto
 *   **Behance:** [jacoboroy](https://www.behance.net/jacoboroy)
-*   **GitHub Principal:** [LuisJacoboRoy](https://github.com)
-*   **GitHub Personal:** [JacoboRoy](https://github.com)
+*   **GitHub:** [LuisJacoboRoy](https://github.com/LuisJacoboRoy)
 *   **Google Developer:** [Perfil Oficial](https://me.developers.google.com/u/luisjacobosantosroy)
-*   **LinkedIn:** [in/jacoboroy](https://linkedin.com)
+*   **LinkedIn:** [Luis Jacobo Santos Roy](https://www.linkedin.com/in/luis-jacobo-santos-roy-39a4b9123)
+*   **Google Developer Groups:** [Perfil GDG](https://gdg.community.dev/u/m9rnbn/)
+*   **Sitio:** [Portafolio](https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/)
 *   **Email:** [killerpollo22@msn.com](mailto:killerpollo22@msn.com)
 
 ---
@@ -70,9 +71,8 @@ Configuración avanzada para indexación de autoridad profesional.
   "@type": "Person",
   "name": "Luis Jacobo Santos Roy",
   "alternateName": ["JacoboRoy", "Luis Jacobo Roy"],
-  "url": "https://github.com",
-  "image": "https://githubusercontent.com",
-  "birthDate": "1990-07-30",
+  "url": "https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/",
+  "image": "https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/profile.jpg",
   "jobTitle": "Programador Informático y Diseñador",
   "description": "Especialista en IT, análisis de datos y diseño institucional con experiencia en organismos gubernamentales como IEPC y SEP.",
   "knowsLanguage": ["Spanish", "English"],
@@ -90,10 +90,12 @@ Configuración avanzada para indexación de autoridad profesional.
     "Digital Campaign Management"
   ],
   "sameAs": [
-    "https://linkedin.com",
+    "https://github.com/LuisJacoboRoy",
+    "https://www.linkedin.com/in/luis-jacobo-santos-roy-39a4b9123",
     "https://www.behance.net/jacoboroy",
     "https://me.developers.google.com/u/luisjacobosantosroy",
-    "https://github.com"
+    "https://gdg.community.dev/u/m9rnbn/",
+    "https://www.facebook.com/roy.saints.3"
   ],
   "contactPoint": {
     "@type": "ContactPoint",

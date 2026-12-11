@@ -92,7 +92,10 @@ function About() {
   const socialLinks = [
     { label: 'GitHub', url: 'https://github.com/LuisJacoboRoy', icon: '→' },
     { label: 'Email', url: 'mailto:killerpollo22@msn.com', icon: '→' },
-    { label: 'LinkedIn', url: 'https://linkedin.com/in/jacoboroy', icon: '→' },
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/in/luis-jacobo-santos-roy-39a4b9123', icon: '→' },
+    { label: 'Behance', url: 'https://www.behance.net/jacoboroy', icon: '→' },
+    { label: 'Google Developer', url: 'https://me.developers.google.com/u/luisjacobosantosroy', icon: '→' },
+    { label: 'Google Developer Groups', url: 'https://gdg.community.dev/u/m9rnbn/', icon: '→' },
   ];
 
   return (
@@ -116,7 +119,7 @@ function About() {
             </div>
             <div className="header-socials">
               {socialLinks.map((link, idx) => (
-                <a key={idx} href={link.url} target="_blank" rel="noopener noreferrer" className="social-link" title={link.label}>
+                <a key={idx} href={link.url} target="_blank" rel="me noopener noreferrer" className="social-link" title={link.label}>
                   {link.icon}
                 </a>
               ))}
