@@ -1,75 +1,147 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/profile.jpg</image:loc>
+      <image:title>Luis Jacobo Santos Roy</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/</loc>
     <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/desarrollo-de-sistemas/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/analisis-de-datos/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/diseno-institucional/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/diseno-editorial-y-marca/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/identidad-digital-y-seo/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/automatizacion-e-ia/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/sitios-web-y-tiendas/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/campanas-digitales/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/consultoria-it/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/capacitacion/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/soporte-y-mantenimiento/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/contenidos-y-medios/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/desarrollo.svg</image:loc>
+      <image:title>Luis Jacobo Santos Roy</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/proyectos/</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/datos.svg</image:loc>
+      <image:title>Luis Jacobo Santos Roy</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/about/</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/profile.jpg</image:loc>
+      <image:title>Luis Jacobo Santos Roy</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/contacto/</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/consultoria.svg</image:loc>
+      <image:title>Luis Jacobo Santos Roy</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/gallery/</loc>
     <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/editorial.svg</image:loc>
+      <image:title>Luis Jacobo Santos Roy</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/desarrollo-de-sistemas/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/desarrollo.svg</image:loc>
+      <image:title>Ilustración de desarrollo de sistemas web</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/analisis-de-datos/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/datos.svg</image:loc>
+      <image:title>Ilustración de análisis de datos y dashboards</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/diseno-institucional/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/institucional.svg</image:loc>
+      <image:title>Ilustración de diseño institucional e identidad</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/diseno-editorial-y-marca/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/editorial.svg</image:loc>
+      <image:title>Ilustración de diseño editorial y de marca</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/identidad-digital-y-seo/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/seo.svg</image:loc>
+      <image:title>Ilustración de identidad digital y SEO de entidad</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/automatizacion-e-ia/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/ia.svg</image:loc>
+      <image:title>Ilustración de automatización e inteligencia artificial aplicada</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/sitios-web-y-tiendas/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/web.svg</image:loc>
+      <image:title>Ilustración de sitio web y tienda en línea</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/campanas-digitales/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/campanas.svg</image:loc>
+      <image:title>Ilustración de campañas digitales</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/consultoria-it/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/consultoria.svg</image:loc>
+      <image:title>Ilustración de consultoría en tecnología</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/capacitacion/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/capacitacion.svg</image:loc>
+      <image:title>Ilustración de capacitación y formación</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/soporte-y-mantenimiento/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/soporte.svg</image:loc>
+      <image:title>Ilustración de soporte y mantenimiento</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/servicios/contenidos-y-medios/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <image:image>
+      <image:loc>https://luisjacoboroy.github.io/JacoboRoyDesarrolladorMexicano/images/servicios/contenidos.svg</image:loc>
+      <image:title>Ilustración de contenidos y medios digitales</image:title>
+    </image:image>
   </url>
 </urlset>
