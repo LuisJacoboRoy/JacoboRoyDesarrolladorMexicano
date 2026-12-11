@@ -51,10 +51,10 @@ Especialista en la gestión de identidades digitales y sistemas empresariales. H
 ---
 
 ## 🔗 Ecosistema Digital y Contacto
-*   **Behance:** [jacoboroy](https://behance.net)
+*   **Behance:** [jacoboroy](https://www.behance.net/jacoboroy)
 *   **GitHub Principal:** [LuisJacoboRoy](https://github.com)
 *   **GitHub Personal:** [JacoboRoy](https://github.com)
-*   **Google Developer:** [Perfil Oficial](https://google.com)
+*   **Google Developer:** [Perfil Oficial](https://me.developers.google.com/u/luisjacobosantosroy)
 *   **LinkedIn:** [in/jacoboroy](https://linkedin.com)
 *   **Email:** [killerpollo22@msn.com](mailto:killerpollo22@msn.com)
 
@@ -91,8 +91,8 @@ Configuración avanzada para indexación de autoridad profesional.
   ],
   "sameAs": [
     "https://linkedin.com",
-    "https://behance.net",
-    "https://google.com",
+    "https://www.behance.net/jacoboroy",
+    "https://me.developers.google.com/u/luisjacobosantosroy",
     "https://github.com"
   ],
   "contactPoint": {
